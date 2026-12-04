@@ -1,5 +1,5 @@
-<img width="3000" height="1256" alt="exercicios" src="https://github.com/user-attachments/assets/4b2ef37f-b68c-4456-b826-e24898efabc2" />
 <img width="3600" height="1402" alt="capa (6)" src="https://github.com/user-attachments/assets/06c2cdd6-28d0-4c3e-a665-d0abb8f2f72c" />
+<img width="3000" height="1256" alt="exercicios" src="https://github.com/user-attachments/assets/4b2ef37f-b68c-4456-b826-e24898efabc2" />
 
 ```markdown
 # Primeiros passos em Kotlin 👣
