@@ -1,12 +1,8 @@
-<img width="3600" height="1402" alt="capa (6)" src="https://github.com/user-attachments/assets/06c2cdd6-28d0-4c3e-a665-d0abb8f2f72c" />
-<img width="3000" height="1256" alt="exercicios" src="https://github.com/user-attachments/assets/4b2ef37f-b68c-4456-b826-e24898efabc2" />
-
-```markdown
 # Primeiros passos em Kotlin 👣
 
 Meus primeiros exercícios de lógica de programação em **Kotlin**. São 21 programas curtos, que rodam no terminal, organizados em três blocos: variáveis e entrada de dados, condicionais e laços de repetição.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/06c2cdd6-28d0-4c3e-a665-d0abb8f2f72c)
 
 ## 📚 Exercícios
 
@@ -43,43 +39,13 @@ Meus primeiros exercícios de lógica de programação em **Kotlin**. São 21 pr
 | `3.9.kt` | Mostra os números de 101 a 110 |
 | `3.10.kt` | Conta quantos de 10 números estão entre 24 e 42 |
 
-![Exercícios](./docs/exercicios.png)
+![Exercícios](https://github.com/user-attachments/assets/4b2ef37f-b68c-4456-b826-e24898efabc2)
 
 ## ▶️ Como rodar
 
 Abra o projeto no IntelliJ IDEA e clique no ▶ ao lado do `fun main()` do exercício que quiser executar. Cada arquivo é um programa independente.
-```
 
----
-
-**Primeiros passos em Kotlin — Lógica de programação**
-
-Coleção de 21 exercícios que marcam o começo do meu aprendizado em Kotlin. Cada exercício é um pequeno programa de terminal com seu próprio `main`: lê dados com `readln()`, converte texto em número, toma decisões com `if/else` e operadores lógicos e repete tarefas com `while` e `for` (incluindo `downTo` e intervalos com `..`). Os problemas vão de mostrar uma variável na tela até calcular médias com validação de notas, contar aprovados e verificar se a pessoa pode votar usando a data atual com `LocalDate`.
-
-**Stack:** Kotlin · IntelliJ IDEA
-
----
-
-Todo mundo começa de algum lugar 👣
-
-Organizei no GitHub os meus primeiros exercícios em Kotlin: 21 programinhas de terminal que me ensinaram a base da programação.
-
-✅ Variáveis e leitura de dados com readln()
-✅ Decisões com if, else if e operadores lógicos
-✅ Repetições com while e for (até uma contagem regressiva para uma "bomba" 💣)
-✅ Validação de entrada, médias e contadores
-
-Olhar para esses códigos hoje mostra o quanto evoluí, e é bom ter esse registro.
-
-Código no GitHub: github.com/ruansantosdev04/primeiros-passos-kotlin
-
-#Kotlin #LogicaDeProgramacao #PrimeirosPassos #Estudos #Programacao
-
----
-
-21 exercícios de lógica de programação em Kotlin: variáveis, entrada de dados, condicionais e laços de repetição.
-
----
+## 💬 Sobre o projeto
 
 Esse repositório guarda os meus primeiros códigos em Kotlin. São exercícios curtos, cada um num arquivo, que fui fazendo para aprender o básico da programação. Deixei a numeração do jeito que estava na lista de exercícios: o bloco 1 é sobre variáveis e entrada de dados, o 2 sobre condicionais e o 3 sobre laços de repetição.
 
